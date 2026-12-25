@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Музыкальный софт для продюсеров",
-  "catalog_version": "0.2.9",
+  "catalog_version": "0.2.10",
   "apps": [
     {
       "id": "splitbeat",
@@ -123,12 +123,16 @@
       ],
       "entry": "organizer.py",
       "win": {
-        "version": "0.1.1",
-        "download_url": "",
-        "size_text": "~700 МБ",
-        "changelog": []
+        "version": "0.2.0",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/crate-win-v0.2.0/Crate.zip",
+        "size_text": "~351 МБ",
+        "changelog": [],
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/crate-win-v0.2.0/Crate.zip"
       },
-      "mac": {}
+      "mac": {},
+      "price_note": "",
+      "closed": false,
+      "closed_reason": ""
     },
     {
       "id": "unify",
