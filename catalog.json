@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Музыкальный софт для продюсеров",
-  "catalog_version": "0.2.7",
+  "catalog_version": "0.2.8",
   "apps": [
     {
       "id": "splitbeat",
@@ -42,12 +42,16 @@
       "entry": "splitbeat.py",
       "self_license": true,
       "win": {
-        "version": "3.0.0 beta",
-        "download_url": "",
-        "size_text": "~7 ГБ (с моделями)",
-        "changelog": []
+        "version": "3.0.2 beta",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.2-beta/SplitBeat.zip",
+        "size_text": "~119 КБ",
+        "changelog": [],
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.2-beta/SplitBeat.zip"
       },
-      "mac": {}
+      "mac": {},
+      "price_note": "",
+      "closed": false,
+      "closed_reason": ""
     },
     {
       "id": "master1",
