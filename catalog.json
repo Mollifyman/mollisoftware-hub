@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Музыкальный софт для продюсеров",
-  "catalog_version": "0.2.11",
+  "catalog_version": "0.2.12",
   "apps": [
     {
       "id": "splitbeat",
@@ -83,11 +83,11 @@
       "entry": "master1.py",
       "self_license": true,
       "win": {
-        "version": "1.5.0",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.5.0/Master1.zip",
+        "version": "1.5.1",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.5.1/Master1.zip",
         "size_text": "~101 КБ",
         "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.5.0/Master1.zip"
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.5.1/Master1.zip"
       },
       "mac": {},
       "price_note": "",
