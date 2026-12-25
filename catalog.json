@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Музыкальный софт для продюсеров",
-  "catalog_version": "0.2.10",
+  "catalog_version": "0.2.11",
   "apps": [
     {
       "id": "splitbeat",
@@ -168,11 +168,15 @@
       "entry": "unify.py",
       "win": {
         "version": "0.1.0",
-        "download_url": "",
-        "size_text": "~200 МБ",
-        "changelog": []
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/unify-win-v0.1.0/Unify.zip",
+        "size_text": "~76 КБ",
+        "changelog": [],
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/unify-win-v0.1.0/Unify.zip"
       },
-      "mac": {}
+      "mac": {},
+      "price_note": "",
+      "closed": false,
+      "closed_reason": ""
     }
   ],
   "hub": {
