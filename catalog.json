@@ -1,202 +1,203 @@
 {
-  "store": "MolliSoftware",
-  "tagline": "Музыкальный софт для продюсеров",
-  "catalog_version": "0.2.14",
-  "apps": [
-    {
-      "id": "splitbeat",
-      "name": "SplitBeat",
-      "tagline": "Разделение трека на вокал, минус и дорожки + тональность и BPM",
-      "glyph": "🎤",
-      "accent": "#b06bff",
-      "accent2": "#ff7ad4",
-      "price": "Lite — бесплатно · Pro — платно",
-      "paid": true,
-      "req": {
-        "os": "Windows 10 / 11 (64-bit)",
-        "cpu": "4 ядра+",
-        "ram_gb": 8,
-        "disk_gb": 12,
-        "nvidia": false
-      },
-      "description": "Разделяет любой трек на вокал, инструментал и отдельные дорожки. Чистит вокал в 4 прохода, сам определяет тональность и темп. Экспорт WAV/MP3, встроенный плеер. Ускорение на NVIDIA.",
-      "install_steps": [
-        "Запусти скачанный SplitBeat Setup.exe",
-        "Выбери диск с местом (модели весят много)",
-        "При первом запуске подтянутся модели — нужен интернет"
-      ],
-      "troubleshooting": [
-        [
-          "Не хватает места",
-          "Освободи 12+ ГБ или ставь на другой диск в установщике"
-        ],
-        [
-          "GPU не работает, считает на CPU",
-          "Обнови драйвер NVIDIA и перезапусти через ⚙ → ускорение GPU"
-        ],
-        [
-          "Оборвалась загрузка моделей",
-          "Просто запусти снова — докачает с того же места"
-        ]
-      ],
-      "entry": "splitbeat.py",
-      "self_license": true,
-      "win": {
-        "version": "3.0.2 beta",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.2-beta/SplitBeat.zip",
-        "size_text": "~119 КБ",
-        "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.2-beta/SplitBeat.zip"
-      },
-      "mac": {},
-      "price_note": "",
-      "closed": false,
-      "closed_reason": ""
-    },
-    {
-      "id": "master1",
-      "name": "Master1",
-      "tagline": "ИИ-мастеринг трека в один клик",
-      "glyph": "🎛️",
-      "accent": "#5ad1ff",
-      "accent2": "#7a8cff",
-      "price": "По подписке",
-      "paid": true,
-      "req": {
-        "os": "Windows 10 / 11 (64-bit)",
-        "cpu": "2 ядра+",
-        "ram_gb": 4,
-        "disk_gb": 2,
-        "nvidia": false
-      },
-      "description": "Автоматический мастеринг: громкость, тональный баланс и плотность под стриминги. Загрузи трек — получи готовый мастер. Оплата BLIK, облачная лицензия.",
-      "install_steps": [
-        "Запусти Master1 Setup.exe",
-        "Войди в аккаунт или оформи подписку"
-      ],
-      "troubleshooting": [
-        [
-          "Не входит в аккаунт",
-          "Проверь интернет — лицензия проверяется в облаке"
-        ]
-      ],
-      "entry": "master1.py",
-      "self_license": true,
-      "win": {
-        "version": "1.5.1",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.5.1/Master1.zip",
-        "size_text": "~101 КБ",
-        "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.5.1/Master1.zip"
-      },
-      "mac": {},
-      "price_note": "",
-      "closed": false,
-      "closed_reason": ""
-    },
-    {
-      "id": "crate",
-      "name": "Crate",
-      "tagline": "Органайзер сэмплов: тип, тональность, BPM",
-      "glyph": "📀",
-      "accent": "#ffb86b",
-      "accent2": "#ff7ad4",
-      "price": "Бесплатно",
-      "paid": false,
-      "req": {
-        "os": "Windows 10 / 11 (64-bit)",
-        "cpu": "2 ядра+",
-        "ram_gb": 4,
-        "disk_gb": 1,
-        "nvidia": false
-      },
-      "description": "Сканирует папки с сэмплами и сам раскладывает их по типу, тональности и BPM. Поиск, фильтры, избранное, прослушивание и перетаскивание прямо во FL Studio.",
-      "install_steps": [
-        "Запусти Crate Setup.exe",
-        "Нажми «＋ Add folder» и укажи папку с сэмплами"
-      ],
-      "troubleshooting": [
-        [
-          "Скан долгий",
-          "Первый раз долго, дальше только новые файлы"
-        ]
-      ],
-      "entry": "organizer.py",
-      "win": {
-        "version": "0.2.0",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/crate-win-v0.2.0/Crate.zip",
-        "size_text": "~351 МБ",
-        "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/crate-win-v0.2.0/Crate.zip"
-      },
-      "mac": {},
-      "price_note": "",
-      "closed": false,
-      "closed_reason": ""
-    },
-    {
-      "id": "unify",
-      "name": "Unify",
-      "tagline": "Конвертер форматов + нормализация громкости",
-      "glyph": "⇄",
-      "accent": "#5ad1ff",
-      "accent2": "#7a8cff",
-      "price": "Бесплатно",
-      "paid": false,
-      "req": {
-        "os": "Windows 10 / 11 (64-bit)",
-        "cpu": "2 ядра+",
-        "ram_gb": 2,
-        "disk_gb": 1,
-        "nvidia": false
-      },
-      "description": "Бесплатный инструмент: конвертирует аудио между wav, mp3, flac и m4a, нормализует громкость под стриминги (LUFS) или по пику и обрезает тишину в начале и конце. Пакетная обработка, перетаскивание файлов и папок. ffmpeg ставится сам.",
-      "install_steps": [
-        "Запусти Unify Setup.exe",
-        "Перетащи файлы или папку, выбери формат и нормализацию, жми «Конвертировать»"
-      ],
-      "troubleshooting": [
-        [
-          "Первый запуск долгий",
-          "Скачивается ffmpeg — нужен интернет один раз"
-        ],
-        [
-          "Файл не добавляется",
-          "Поддерживаются аудиоформаты (wav, mp3, flac, m4a, ogg и т.п.)"
-        ]
-      ],
-      "entry": "unify.py",
-      "win": {
-        "version": "0.1.0",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/unify-win-v0.1.0/Unify.zip",
-        "size_text": "~76 КБ",
-        "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/unify-win-v0.1.0/Unify.zip"
-      },
-      "mac": {},
-      "price_note": "",
-      "closed": false,
-      "closed_reason": ""
-    }
-  ],
-  "hub": {
-    "win": {
-      "version": "0.7.7 beta",
-      "download_url": "",
-      "size_text": "~200 МБ",
-      "changelog": [],
-      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.7.7-beta/Hub.zip"
-    },
-    "mac": {
-      "version": "0.7.7",
-      "size_text": "",
-      "changelog": [],
-      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-mac-v0.7.7/Hub.zip"
-    }
+ "store": "MolliSoftware",
+ "tagline": "Музыкальный софт для продюсеров",
+ "catalog_version": "0.2.14",
+ "apps": [
+  {
+   "id": "splitbeat",
+   "name": "SplitBeat",
+   "tagline": "Разделение трека на вокал, минус и дорожки + тональность и BPM",
+   "glyph": "🎤",
+   "accent": "#b06bff",
+   "accent2": "#ff7ad4",
+   "price": "Lite — бесплатно · Pro — платно",
+   "paid": true,
+   "req": {
+    "os": "Windows 10 / 11 (64-bit)",
+    "cpu": "4 ядра+",
+    "ram_gb": 8,
+    "disk_gb": 12,
+    "nvidia": false
+   },
+   "description": "Разделяет любой трек на вокал, инструментал и отдельные дорожки. Чистит вокал в 4 прохода, сам определяет тональность и темп. Экспорт WAV/MP3, встроенный плеер. Ускорение на NVIDIA.",
+   "install_steps": [
+    "Запусти скачанный SplitBeat Setup.exe",
+    "Выбери диск с местом (модели весят много)",
+    "При первом запуске подтянутся модели — нужен интернет"
+   ],
+   "troubleshooting": [
+    [
+     "Не хватает места",
+     "Освободи 12+ ГБ или ставь на другой диск в установщике"
+    ],
+    [
+     "GPU не работает, считает на CPU",
+     "Обнови драйвер NVIDIA и перезапусти через ⚙ → ускорение GPU"
+    ],
+    [
+     "Оборвалась загрузка моделей",
+     "Просто запусти снова — докачает с того же места"
+    ]
+   ],
+   "entry": "splitbeat.py",
+   "self_license": true,
+   "win": {
+    "version": "3.0.2 beta",
+    "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.2-beta/SplitBeat.zip",
+    "size_text": "~119 КБ",
+    "changelog": [],
+    "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.2-beta/SplitBeat.zip"
+   },
+   "mac": {},
+   "price_note": "",
+   "closed": false,
+   "closed_reason": ""
   },
-  "announcement": {
-    "active": true,
-    "text": "Hub находится в режиме разработки и постоянно улучшается. В случае ошибок в приложениях, просим немедленно писать нам на почту ant0shakart0ha@gmail.com. Так же добавьте скриншоты ошибки и описание проблемы.",
-    "level": "warn"
+  {
+   "id": "master1",
+   "name": "Master1",
+   "tagline": "ИИ-мастеринг трека в один клик",
+   "glyph": "🎛️",
+   "accent": "#5ad1ff",
+   "accent2": "#7a8cff",
+   "price": "По подписке",
+   "paid": true,
+   "req": {
+    "os": "Windows 10 / 11 (64-bit)",
+    "cpu": "2 ядра+",
+    "ram_gb": 4,
+    "disk_gb": 2,
+    "nvidia": false
+   },
+   "description": "Автоматический мастеринг: громкость, тональный баланс и плотность под стриминги. Загрузи трек — получи готовый мастер. Оплата BLIK, облачная лицензия.",
+   "install_steps": [
+    "Запусти Master1 Setup.exe",
+    "Войди в аккаунт или оформи подписку"
+   ],
+   "troubleshooting": [
+    [
+     "Не входит в аккаунт",
+     "Проверь интернет — лицензия проверяется в облаке"
+    ]
+   ],
+   "entry": "master1.py",
+   "self_license": true,
+   "win": {
+    "version": "1.5.1",
+    "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.5.1/Master1.zip",
+    "size_text": "~101 КБ",
+    "changelog": [],
+    "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.5.1/Master1.zip"
+   },
+   "mac": {},
+   "price_note": "",
+   "closed": false,
+   "closed_reason": ""
+  },
+  {
+   "id": "crate",
+   "name": "Crate",
+   "tagline": "Органайзер сэмплов: тип, тональность, BPM",
+   "glyph": "📀",
+   "accent": "#ffb86b",
+   "accent2": "#ff7ad4",
+   "price": "Бесплатно",
+   "paid": false,
+   "req": {
+    "os": "Windows 10 / 11 (64-bit)",
+    "cpu": "2 ядра+",
+    "ram_gb": 4,
+    "disk_gb": 1,
+    "nvidia": false
+   },
+   "description": "Сканирует папки с сэмплами и сам раскладывает их по типу, тональности и BPM. Поиск, фильтры, избранное, прослушивание и перетаскивание прямо во FL Studio.",
+   "install_steps": [
+    "Запусти Crate Setup.exe",
+    "Нажми «＋ Add folder» и укажи папку с сэмплами"
+   ],
+   "troubleshooting": [
+    [
+     "Скан долгий",
+     "Первый раз долго, дальше только новые файлы"
+    ]
+   ],
+   "entry": "organizer.py",
+   "win": {
+    "version": "0.2.0",
+    "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/crate-win-v0.2.0/Crate.zip",
+    "size_text": "~351 МБ",
+    "changelog": [],
+    "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/crate-win-v0.2.0/Crate.zip"
+   },
+   "mac": {},
+   "price_note": "",
+   "closed": false,
+   "closed_reason": ""
+  },
+  {
+   "id": "unify",
+   "name": "Unify",
+   "tagline": "Конвертер форматов + нормализация громкости",
+   "glyph": "⇄",
+   "accent": "#5ad1ff",
+   "accent2": "#7a8cff",
+   "price": "Бесплатно",
+   "paid": false,
+   "req": {
+    "os": "Windows 10 / 11 (64-bit)",
+    "cpu": "2 ядра+",
+    "ram_gb": 2,
+    "disk_gb": 1,
+    "nvidia": false
+   },
+   "description": "Бесплатный инструмент: конвертирует аудио между wav, mp3, flac и m4a, нормализует громкость под стриминги (LUFS) или по пику и обрезает тишину в начале и конце. Пакетная обработка, перетаскивание файлов и папок. ffmpeg ставится сам.",
+   "install_steps": [
+    "Запусти Unify Setup.exe",
+    "Перетащи файлы или папку, выбери формат и нормализацию, жми «Конвертировать»"
+   ],
+   "troubleshooting": [
+    [
+     "Первый запуск долгий",
+     "Скачивается ffmpeg — нужен интернет один раз"
+    ],
+    [
+     "Файл не добавляется",
+     "Поддерживаются аудиоформаты (wav, mp3, flac, m4a, ogg и т.п.)"
+    ]
+   ],
+   "entry": "unify.py",
+   "win": {
+    "version": "0.1.0",
+    "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/unify-win-v0.1.0/Unify.zip",
+    "size_text": "~76 КБ",
+    "changelog": [],
+    "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/unify-win-v0.1.0/Unify.zip"
+   },
+   "mac": {},
+   "price_note": "",
+   "closed": false,
+   "closed_reason": ""
   }
+ ],
+ "hub": {
+  "win": {
+   "version": "0.7.7 beta",
+   "download_url": "",
+   "size_text": "~200 МБ",
+   "changelog": [],
+   "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.7.7-beta/Hub.zip"
+  },
+  "mac": {
+   "version": "0.7.7 beta",
+   "download_url": "",
+   "size_text": "~200 МБ",
+   "changelog": [],
+   "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.7.7-beta/Hub.zip"
+  }
+ },
+ "announcement": {
+  "active": true,
+  "text": "Hub находится в режиме разработки и постоянно улучшается. В случае ошибок в приложениях, просим немедленно писать нам на почту ant0shakart0ha@gmail.com. Так же добавьте скриншоты ошибки и описание проблемы.",
+  "level": "warn"
+ }
 }
