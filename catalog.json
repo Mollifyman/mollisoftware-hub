@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Музыкальный софт для продюсеров",
-  "catalog_version": "0.2.12",
+  "catalog_version": "0.2.13",
   "apps": [
     {
       "id": "splitbeat",
@@ -181,13 +181,11 @@
   ],
   "hub": {
     "win": {
-      "version": "0.7.5 beta",
+      "version": "0.7.7 beta",
       "download_url": "",
       "size_text": "~200 МБ",
-      "changelog": [
-        "В ⚙ Настройках добавлен блок «Обновление Hub»"
-      ],
-      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.7.5-beta/Hub.zip"
+      "changelog": [],
+      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.7.7-beta/Hub.zip"
     },
     "mac": {}
   },
