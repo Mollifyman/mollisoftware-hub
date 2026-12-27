@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.25",
+  "catalog_version": "0.2.26",
   "apps": [
     {
       "id": "splitbeat",
@@ -49,16 +49,17 @@
         "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.3-beta/SplitBeat.zip"
       },
       "mac": {
-        "version": "3.0.3 beta",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.3-beta/SplitBeat.zip",
-        "size_text": "~120 КБ",
+        "version": "3.0.5 beta",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-mac-v3.0.5-beta/SplitBeat.zip",
+        "size_text": "~111 КБ",
         "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.3-beta/SplitBeat.zip"
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-mac-v3.0.5-beta/SplitBeat.zip"
       },
       "price_note": "",
       "closed": false,
       "closed_reason": "",
-      "plans": []
+      "plans": [],
+      "currency": "€"
     },
     {
       "id": "master1",
