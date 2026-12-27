@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.35",
+  "catalog_version": "0.2.36",
   "apps": [
     {
       "id": "splitbeat",
@@ -309,11 +309,11 @@
       "entry": "mimic.py",
       "self_license": true,
       "win": {
-        "version": "",
-        "download_url": "",
-        "size_text": "",
+        "version": "0.1.1",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/mimic-win-v0.1.1/Mimic.zip",
+        "size_text": "~243 МБ",
         "changelog": [],
-        "update_url": ""
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/mimic-win-v0.1.1/Mimic.zip"
       },
       "mac": {},
       "price_note": "",
