@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.28",
+  "catalog_version": "0.2.29",
   "apps": [
     {
       "id": "splitbeat",
@@ -139,11 +139,11 @@
       ],
       "entry": "organizer.py",
       "win": {
-        "version": "0.2.1",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/crate-win-v0.2.1/Crate.zip",
+        "version": "0.2.3",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/crate-win-v0.2.3/Crate.zip",
         "size_text": "~351 МБ",
         "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/crate-win-v0.2.1/Crate.zip"
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/crate-win-v0.2.3/Crate.zip"
       },
       "mac": {
         "version": "0.2.1",
@@ -155,7 +155,8 @@
       "price_note": "",
       "closed": false,
       "closed_reason": "",
-      "plans": []
+      "plans": [],
+      "currency": "€"
     },
     {
       "id": "unify",
