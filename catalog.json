@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.24",
+  "catalog_version": "0.2.25",
   "apps": [
     {
       "id": "splitbeat",
@@ -249,14 +249,14 @@
       "download_url": "",
       "size_text": "~200 МБ",
       "changelog": [],
-      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.8.3-beta/Hub.zip"
+      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-mac-v0.8.3-beta/Hub.zip"
     },
     "mac": {
       "version": "0.8.3 beta",
       "download_url": "",
       "size_text": "~200 МБ",
       "changelog": [],
-      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.8.3-beta/Hub.zip"
+      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-mac-v0.8.3-beta/Hub.zip"
     }
   },
   "announcement": {
