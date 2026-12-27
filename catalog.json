@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.32",
+  "catalog_version": "0.2.33",
   "apps": [
     {
       "id": "splitbeat",
@@ -246,27 +246,27 @@
       "currency": "€",
       "plans": [
         {
-          "id": "m1",
+          "id": "1",
           "name": "1 месяц",
           "days": 30,
           "price": 4.99
         },
         {
-          "id": "m3",
+          "id": "3",
           "name": "3 месяца",
           "days": 91,
           "price": 11.99,
           "badge": "Выгодно"
         },
         {
-          "id": "y1",
+          "id": "1",
           "name": "1 год",
           "days": 365,
           "price": 29.99,
           "badge": "-40%"
         },
         {
-          "id": "life",
+          "id": "p3",
           "name": "Навсегда",
           "days": 0,
           "price": 59.99,
@@ -274,11 +274,11 @@
         }
       ],
       "win": {
-        "version": "0.1.0",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/fusion-win-v0.1.0/Fusion.zip",
-        "size_text": "",
+        "version": "0.1.1",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/fusion-win-v0.1.1/Fusion.zip",
+        "size_text": "~243 МБ",
         "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/fusion-win-v0.1.0/Fusion.zip"
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/fusion-win-v0.1.1/Fusion.zip"
       },
       "mac": {},
       "price_note": "",
