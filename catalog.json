@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.33",
+  "catalog_version": "0.2.34",
   "apps": [
     {
       "id": "splitbeat",
@@ -318,7 +318,7 @@
       "mac": {},
       "price_note": "",
       "closed": true,
-      "closed_reason": "В разработке. Этап 1 — перевод и переозвучка твоим голосом (EN/PL). Этап 2 — синхронизация губ.",
+      "closed_reason": "В разработке.",
       "currency": "€",
       "plans": []
     }
