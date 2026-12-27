@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
-  "tagline": "Музыкальный софт для продюсеров",
-  "catalog_version": "0.2.22",
+  "tagline": "Весь продакшн в одном месте",
+  "catalog_version": "0.2.24",
   "apps": [
     {
       "id": "splitbeat",
@@ -205,22 +205,58 @@
       "closed": false,
       "closed_reason": "",
       "plans": []
+    },
+    {
+      "id": "mimic",
+      "name": "Mimic",
+      "category": "other",
+      "tagline": "Переозвучка видео твоим голосом на другой язык",
+      "glyph": "🎙",
+      "accent": "#1dd6c0",
+      "accent2": "#3d7aff",
+      "price": "Скоро",
+      "paid": true,
+      "req": {
+        "os": "Windows 10 / 11 (64-bit)",
+        "cpu": "6 ядер+",
+        "ram_gb": 16,
+        "disk_gb": 20,
+        "nvidia": true
+      },
+      "description": "Заливаешь готовое видео на русском — Mimic распознаёт речь, переводит и переозвучивает его ТВОИМ голосом на английский и польский, подгоняя тайминг под оригинал. Следующий этап — синхронизация движения губ под новую озвучку.",
+      "install_steps": [],
+      "troubleshooting": [],
+      "entry": "mimic.py",
+      "self_license": true,
+      "win": {
+        "version": "",
+        "download_url": "",
+        "size_text": "",
+        "changelog": [],
+        "update_url": ""
+      },
+      "mac": {},
+      "price_note": "",
+      "closed": true,
+      "closed_reason": "В разработке. Этап 1 — перевод и переозвучка твоим голосом (EN/PL). Этап 2 — синхронизация губ.",
+      "currency": "€",
+      "plans": []
     }
   ],
   "hub": {
     "win": {
-      "version": "0.8.2 beta",
+      "version": "0.8.3 beta",
       "download_url": "",
       "size_text": "~200 МБ",
       "changelog": [],
-      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-mac-v0.8.2-beta/Hub.zip"
+      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.8.3-beta/Hub.zip"
     },
     "mac": {
-      "version": "0.8.2 beta",
+      "version": "0.8.3 beta",
       "download_url": "",
       "size_text": "~200 МБ",
       "changelog": [],
-      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-mac-v0.8.2-beta/Hub.zip"
+      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.8.3-beta/Hub.zip"
     }
   },
   "announcement": {
