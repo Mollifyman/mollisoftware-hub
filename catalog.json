@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.30",
+  "catalog_version": "0.2.32",
   "apps": [
     {
       "id": "splitbeat",
@@ -209,6 +209,82 @@
       "closed_reason": "",
       "plans": [],
       "currency": "€"
+    },
+    {
+      "id": "fusion",
+      "name": "Fusion",
+      "tagline": "Мэшап из двух треков — вокал на чужой бит",
+      "glyph": "🔀",
+      "accent": "#b06bff",
+      "accent2": "#ff7ad4",
+      "price": "По подписке",
+      "paid": true,
+      "req": {
+        "os": "Windows 10 / 11 (64-bit)",
+        "cpu": "4 ядра+",
+        "ram_gb": 8,
+        "disk_gb": 4,
+        "nvidia": false
+      },
+      "description": "Mashup-студия: кинь два трека — Fusion определит тональность и темп обоих, подгонит один под другой, вытащит вокал из одного и минус из другого и склеит готовый мэшап. Подгон темпа и тональности, выравнивание по долям, экспорт в WAV/MP3. Оплата BLIK, облачная лицензия.",
+      "install_steps": [
+        "Запусти Fusion Setup.exe",
+        "Оформи подписку и активируй ключ в программе"
+      ],
+      "troubleshooting": [
+        [
+          "Авто-разделение не работает",
+          "Нужен движок разделения (ставится один раз). Либо дай готовые вокал и минус, отметив «это уже готовый стем»."
+        ],
+        [
+          "Сильно плывёт звук",
+          "Если темпы треков сильно разные — выбери «в темп минуса» или «среднее» в настройках мэшапа."
+        ]
+      ],
+      "entry": "fusion.py",
+      "self_license": true,
+      "currency": "€",
+      "plans": [
+        {
+          "id": "m1",
+          "name": "1 месяц",
+          "days": 30,
+          "price": 4.99
+        },
+        {
+          "id": "m3",
+          "name": "3 месяца",
+          "days": 91,
+          "price": 11.99,
+          "badge": "Выгодно"
+        },
+        {
+          "id": "y1",
+          "name": "1 год",
+          "days": 365,
+          "price": 29.99,
+          "badge": "-40%"
+        },
+        {
+          "id": "life",
+          "name": "Навсегда",
+          "days": 0,
+          "price": 59.99,
+          "badge": "Лучший выбор"
+        }
+      ],
+      "win": {
+        "version": "0.1.0",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/fusion-win-v0.1.0/Fusion.zip",
+        "size_text": "",
+        "changelog": [],
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/fusion-win-v0.1.0/Fusion.zip"
+      },
+      "mac": {},
+      "price_note": "",
+      "closed": true,
+      "closed_reason": "В разработке.",
+      "category": "music"
     },
     {
       "id": "mimic",
