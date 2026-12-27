@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.27",
+  "catalog_version": "0.2.28",
   "apps": [
     {
       "id": "splitbeat",
@@ -91,11 +91,11 @@
       "entry": "master1.py",
       "self_license": true,
       "win": {
-        "version": "1.5.1",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.5.1/Master1.zip",
-        "size_text": "~101 КБ",
+        "version": "1.5.6",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.5.6/Master1.zip",
+        "size_text": "~104 КБ",
         "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.5.1/Master1.zip"
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.5.6/Master1.zip"
       },
       "mac": {
         "version": "1.5.1",
@@ -107,7 +107,8 @@
       "price_note": "",
       "closed": false,
       "closed_reason": "",
-      "plans": []
+      "plans": [],
+      "currency": "€"
     },
     {
       "id": "crate",
