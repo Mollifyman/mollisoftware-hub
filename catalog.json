@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.48",
+  "catalog_version": "0.2.49",
   "apps": [
     {
       "id": "splitbeat",
@@ -147,10 +147,10 @@
       },
       "mac": {
         "version": "0.3.1",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/crate-win-v0.3.1/Crate.zip",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/crate-mac-v0.3.1/Crate.zip",
         "size_text": "~253 МБ",
         "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/crate-win-v0.3.1/Crate.zip"
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/crate-mac-v0.3.1/Crate.zip"
       },
       "price_note": "",
       "closed": false,
