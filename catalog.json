@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.57",
+  "catalog_version": "0.2.58",
   "apps": [
     {
       "id": "splitbeat",
