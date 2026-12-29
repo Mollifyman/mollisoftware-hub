@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.64",
+  "catalog_version": "0.2.65",
   "apps": [
     {
       "id": "splitbeat",
@@ -42,18 +42,18 @@
       "entry": "splitbeat.py",
       "self_license": true,
       "win": {
-        "version": "3.0.7 beta",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.7-beta/SplitBeat.zip",
+        "version": "3.0.8 beta",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.8-beta/SplitBeat.zip",
         "size_text": "~119 КБ",
         "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.7-beta/SplitBeat.zip"
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.8-beta/SplitBeat.zip"
       },
       "mac": {
-        "version": "3.0.7 beta",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-mac-v3.0.7-beta/SplitBeat.zip",
+        "version": "3.0.8 beta",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-mac-v3.0.8-beta/SplitBeat.zip",
         "size_text": "~119 КБ",
         "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-mac-v3.0.7-beta/SplitBeat.zip"
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-mac-v3.0.8-beta/SplitBeat.zip"
       },
       "price_note": "",
       "closed": false,
