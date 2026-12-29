@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.59",
+  "catalog_version": "0.2.60",
   "apps": [
     {
       "id": "splitbeat",
@@ -444,18 +444,18 @@
   ],
   "hub": {
     "win": {
-      "version": "0.9.3 beta",
+      "version": "0.9.4 beta",
       "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.9.3-beta/MolliSoftwareHub_Setup.exe",
       "size_text": "~112 МБ",
       "changelog": [],
-      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.9.3-beta/Hub.zip"
+      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.9.4-beta/Hub.zip"
     },
     "mac": {
-      "version": "0.9.3 beta",
+      "version": "0.9.4 beta",
       "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.9.3-beta/MolliSoftwareHub_Setup.exe",
       "size_text": "~112 МБ",
       "changelog": [],
-      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.9.3-beta/Hub.zip"
+      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.9.4-beta/Hub.zip"
     }
   },
   "announcement": {
