@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.45",
+  "catalog_version": "0.2.46",
   "apps": [
     {
       "id": "splitbeat",
@@ -42,11 +42,11 @@
       "entry": "splitbeat.py",
       "self_license": true,
       "win": {
-        "version": "3.0.5 beta",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.5-beta/SplitBeat.zip",
-        "size_text": "~111 КБ",
+        "version": "3.0.6 beta",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.6-beta/SplitBeat.zip",
+        "size_text": "~116 КБ",
         "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.5-beta/SplitBeat.zip"
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/splitbeat-win-v3.0.6-beta/SplitBeat.zip"
       },
       "mac": {
         "version": "3.0.5 beta",
@@ -246,27 +246,27 @@
       "currency": "€",
       "plans": [
         {
-          "id": "1",
+          "id": "m1",
           "name": "1 месяц",
           "days": 30,
           "price": 4.99
         },
         {
-          "id": "3",
+          "id": "m3",
           "name": "3 месяца",
           "days": 91,
           "price": 11.99,
           "badge": "Выгодно"
         },
         {
-          "id": "1",
+          "id": "y1",
           "name": "1 год",
           "days": 365,
           "price": 29.99,
           "badge": "-40%"
         },
         {
-          "id": "p3",
+          "id": "life",
           "name": "Навсегда",
           "days": 0,
           "price": 59.99,
@@ -285,6 +285,35 @@
       "closed": true,
       "closed_reason": "В разработке.",
       "category": "music"
+    },
+    {
+      "id": "vocalstudio",
+      "name": "Vocal Studio",
+      "tagline": "Автотюн и чистка вокала в один клик",
+      "glyph": "🎤",
+      "accent": "#ff5f8f",
+      "accent2": "#ff9a5f",
+      "price": "Скоро",
+      "paid": true,
+      "req": {
+        "os": "Windows 10 / 11 (64-bit)",
+        "cpu": "2 ядра+",
+        "ram_gb": 4,
+        "disk_gb": 2,
+        "nvidia": false
+      },
+      "description": "Загрузи домашнюю запись голоса, выбери стиль и нажми одну кнопку. Vocal Studio сам определит тональность, подтянет ноты, уберёт шум и шипящие, сделает голос плотным и ярким, добавит реверб и эхо. Видно, как спел и что стало, а «До» и «После» переключаются прямо во время игры. Можно подложить бит. Экспорт в WAV и MP3.",
+      "install_steps": [],
+      "troubleshooting": [],
+      "entry": "vocalstudio.py",
+      "self_license": true,
+      "win": {},
+      "mac": {},
+      "price_note": "",
+      "closed": true,
+      "closed_reason": "В разработке.",
+      "currency": "€",
+      "plans": []
     },
     {
       "id": "mimic",
