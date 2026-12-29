@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.56",
+  "catalog_version": "0.2.57",
   "apps": [
     {
       "id": "splitbeat",
@@ -310,8 +310,8 @@
       },
       "mac": {},
       "price_note": "",
-      "closed": true,
-      "closed_reason": "В разработке.",
+      "closed": false,
+      "closed_reason": "",
       "category": "music"
     },
     {
