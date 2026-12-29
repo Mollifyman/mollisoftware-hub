@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.61",
+  "catalog_version": "0.2.62",
   "apps": [
     {
       "id": "splitbeat",
@@ -330,13 +330,19 @@
         }
       ],
       "win": {
-        "version": "0.2.4",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/fusion-win-v0.2.4/Fusion.zip",
+        "version": "0.2.6",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/fusion-win-v0.2.6/Fusion.zip",
         "size_text": "~253 МБ",
         "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/fusion-win-v0.2.4/Fusion.zip"
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/fusion-win-v0.2.6/Fusion.zip"
       },
-      "mac": {},
+      "mac": {
+        "version": "0.2.6",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/fusion-mac-v0.2.6/Fusion_mac.zip",
+        "size_text": "~118 КБ",
+        "changelog": [],
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/fusion-mac-v0.2.6/Fusion_mac.zip"
+      },
       "price_note": "",
       "closed": false,
       "closed_reason": "",
