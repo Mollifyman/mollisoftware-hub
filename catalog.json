@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.54",
+  "catalog_version": "0.2.56",
   "apps": [
     {
       "id": "splitbeat",
@@ -107,7 +107,35 @@
       "price_note": "",
       "closed": false,
       "closed_reason": "",
-      "plans": [],
+      "plans": [
+        {
+          "id": "1d30",
+          "name": "1 месяц",
+          "days": 30,
+          "price": 5.99
+        },
+        {
+          "id": "3d91",
+          "name": "3 месяца",
+          "days": 91,
+          "price": 14.99,
+          "badge": "Выгодно"
+        },
+        {
+          "id": "1d365",
+          "name": "1 год",
+          "days": 365,
+          "price": 39.99,
+          "badge": "-44%"
+        },
+        {
+          "id": "p3d0",
+          "name": "Навсегда",
+          "days": 0,
+          "price": 79.99,
+          "badge": "Лучший выбор"
+        }
+      ],
       "currency": "€"
     },
     {
@@ -263,7 +291,7 @@
           "name": "1 год",
           "days": 365,
           "price": 29.99,
-          "badge": "-40%"
+          "badge": "-50%"
         },
         {
           "id": "p3d0",
@@ -313,7 +341,35 @@
       "closed": true,
       "closed_reason": "В разработке.",
       "currency": "€",
-      "plans": []
+      "plans": [
+        {
+          "id": "1d30",
+          "name": "1 месяц",
+          "days": 30,
+          "price": 4.99
+        },
+        {
+          "id": "3d91",
+          "name": "3 месяца",
+          "days": 91,
+          "price": 11.99,
+          "badge": "Выгодно"
+        },
+        {
+          "id": "1d365",
+          "name": "1 год",
+          "days": 365,
+          "price": 34.99,
+          "badge": "-42%"
+        },
+        {
+          "id": "p3d0",
+          "name": "Навсегда",
+          "days": 0,
+          "price": 69.99,
+          "badge": "Лучший выбор"
+        }
+      ]
     },
     {
       "id": "mimic",
