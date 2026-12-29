@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.58",
+  "catalog_version": "0.2.59",
   "apps": [
     {
       "id": "splitbeat",
@@ -58,7 +58,35 @@
       "price_note": "",
       "closed": false,
       "closed_reason": "",
-      "plans": [],
+      "plans": [
+        {
+          "id": "m1",
+          "name": "1 месяц",
+          "days": 30,
+          "price": 3.49
+        },
+        {
+          "id": "m3",
+          "name": "3 месяца",
+          "days": 91,
+          "price": 8.99,
+          "badge": "Выгодно"
+        },
+        {
+          "id": "y1",
+          "name": "1 год",
+          "days": 365,
+          "price": 24.99,
+          "badge": "🎄 -37%"
+        },
+        {
+          "id": "life",
+          "name": "Навсегда",
+          "days": 0,
+          "price": 49.99,
+          "badge": "🎄 Лучший выбор"
+        }
+      ],
       "currency": "€"
     },
     {
@@ -416,18 +444,18 @@
   ],
   "hub": {
     "win": {
-      "version": "0.9.2 beta",
-      "download_url": "",
-      "size_text": "~200 МБ",
+      "version": "0.9.3 beta",
+      "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.9.3-beta/MolliSoftwareHub_Setup.exe",
+      "size_text": "~112 МБ",
       "changelog": [],
-      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-mac-v0.9.2-beta/Hub.zip"
+      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.9.3-beta/Hub.zip"
     },
     "mac": {
-      "version": "0.9.2 beta",
-      "download_url": "",
-      "size_text": "~200 МБ",
+      "version": "0.9.3 beta",
+      "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.9.3-beta/MolliSoftwareHub_Setup.exe",
+      "size_text": "~112 МБ",
       "changelog": [],
-      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-mac-v0.9.2-beta/Hub.zip"
+      "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/hub-win-v0.9.3-beta/Hub.zip"
     }
   },
   "announcement": {
