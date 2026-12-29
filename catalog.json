@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.49",
+  "catalog_version": "0.2.50",
   "apps": [
     {
       "id": "splitbeat",
@@ -191,11 +191,11 @@
       ],
       "entry": "unify.py",
       "win": {
-        "version": "0.1.2",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/unify-win-v0.1.2/Unify.zip",
-        "size_text": "~81 КБ",
+        "version": "0.2.1",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/unify-win-v0.2.1/Unify.zip",
+        "size_text": "~129 МБ",
         "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/unify-win-v0.1.2/Unify.zip"
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/unify-win-v0.2.1/Unify.zip"
       },
       "mac": {
         "version": "0.1.1",
