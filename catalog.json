@@ -1,7 +1,7 @@
 {
   "store": "MolliSoftware",
   "tagline": "Весь продакшн в одном месте",
-  "catalog_version": "0.2.46",
+  "catalog_version": "0.2.47",
   "apps": [
     {
       "id": "splitbeat",
@@ -91,11 +91,11 @@
       "entry": "master1.py",
       "self_license": true,
       "win": {
-        "version": "1.5.6",
-        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.5.6/Master1.zip",
-        "size_text": "~104 КБ",
+        "version": "1.6.4",
+        "download_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.6.4/Master1.zip",
+        "size_text": "~254 МБ",
         "changelog": [],
-        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.5.6/Master1.zip"
+        "update_url": "https://github.com/Mollifyman/mollisoftware-hub/releases/download/master1-win-v1.6.4/Master1.zip"
       },
       "mac": {
         "version": "1.5.1",
